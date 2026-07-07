@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.pkl
+*.csv
+*.json
+*.png
+*.log
+models/
+data/

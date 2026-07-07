@@ -1,0 +1,33 @@
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.10.0
+
+# Imbalanced Learning
+imbalanced-learn>=0.11.0
+
+# Model Persistence
+joblib>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Web Application
+streamlit>=1.25.0
+plotly>=5.15.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.25.0
+
+# Optional: XGBoost for comparison
+xgboost>=2.0.0
+
+# Optional: LightGBM for comparison
+lightgbm>=4.0.0
+
+# Utilities
+tqdm>=4.65.0
+python-dotenv>=1.0.0
